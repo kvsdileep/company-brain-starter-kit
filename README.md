@@ -33,7 +33,7 @@ A confident wrong answer is worse than no answer.
 
 1. **Get the kit onto your machine.** Clone it or download the ZIP.
    ```bash
-   git clone <this repo's URL> company-brain-starter-kit
+   git clone https://github.com/kvsdileep/company-brain-starter-kit.git
    ```
 2. **Open it in your agent.** Claude Code, Codex, Cursor, or any agent that reads `AGENTS.md`.
    ```bash
